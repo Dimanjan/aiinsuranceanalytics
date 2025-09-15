@@ -1,0 +1,160 @@
+[
+  {
+    "id": "prod-1",
+    "productId": "HLT-ABC-001",
+    "insurerName": "ABC Insurance",
+    "productName": "Family Health Plus",
+    "productType": "health",
+    "premiumAnnual": 1200,
+    "premiumMonthly": 100,
+    "currency": "NPR",
+    "sumAssured": 1000000,
+    "deductible": 5000,
+    "coveredItems": [
+      {"item": "inpatient_hospitalization", "limit": 1000000},
+      {"item": "pre_and_post_hospitalization", "limit": 25000},
+      {"item": "emergency_room", "limit": 10000}
+    ],
+    "exclusions": [
+      "Pre-existing conditions in first 2 years",
+      "Cosmetic surgery",
+      "Alcohol-induced illnesses",
+      "Mental health conditions"
+    ],
+    "waitingPeriods": [
+      {"condition": "pre-existing", "periodDays": 730},
+      {"condition": "maternity", "periodDays": 270}
+    ],
+    "eligibilityRules": "age 18-65",
+    "riders": [
+      {"name": "maternity", "price": 200},
+      {"name": "dental", "price": 150}
+    ],
+    "tcChunks": [
+      {
+        "chunkId": "c1",
+        "text": "Pre-existing diseases are not covered for first 24 months from the policy inception date. This includes any condition that existed before the policy start date.",
+        "page": 3,
+        "offset": 120
+      },
+      {
+        "chunkId": "c2",
+        "text": "Co-pay of 20% applies for claims above 50,000 NPR. The insured is responsible for this co-payment amount.",
+        "page": 6,
+        "offset": 11
+      },
+      {
+        "chunkId": "c3",
+        "text": "Emergency room visits are covered up to 10,000 NPR per incident, subject to medical necessity.",
+        "page": 4,
+        "offset": 45
+      }
+    ],
+    "lastUpdated": "2025-01-01T00:00:00.000Z",
+    "sourceDocumentHash": "sample-abc-health.pdf",
+    "isActive": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "prod-2",
+    "productId": "HLT-XYZ-002",
+    "insurerName": "XYZ Insurance",
+    "productName": "Comprehensive Health Care",
+    "productType": "health",
+    "premiumAnnual": 2500,
+    "premiumMonthly": 208,
+    "currency": "NPR",
+    "sumAssured": 2000000,
+    "deductible": 10000,
+    "coveredItems": [
+      {"item": "inpatient_hospitalization", "limit": 2000000},
+      {"item": "pre_and_post_hospitalization", "limit": 50000},
+      {"item": "emergency_room", "limit": 25000},
+      {"item": "diagnostic_tests", "limit": 30000}
+    ],
+    "exclusions": [
+      "Pre-existing conditions in first 12 months",
+      "Cosmetic surgery",
+      "Experimental treatments"
+    ],
+    "waitingPeriods": [
+      {"condition": "pre-existing", "periodDays": 365},
+      {"condition": "maternity", "periodDays": 180}
+    ],
+    "eligibilityRules": "age 18-70",
+    "riders": [
+      {"name": "maternity", "price": 300},
+      {"name": "dental", "price": 200},
+      {"name": "vision", "price": 100}
+    ],
+    "tcChunks": [
+      {
+        "chunkId": "c4",
+        "text": "Pre-existing conditions are covered after 12 months waiting period, provided they are disclosed at the time of application.",
+        "page": 2,
+        "offset": 80
+      },
+      {
+        "chunkId": "c5",
+        "text": "No co-payment required for network hospitals. Cashless treatment available at 500+ hospitals nationwide.",
+        "page": 5,
+        "offset": 25
+      }
+    ],
+    "lastUpdated": "2025-01-01T00:00:00.000Z",
+    "sourceDocumentHash": "sample-xyz-health.pdf",
+    "isActive": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "prod-3",
+    "productId": "MOT-DEF-003",
+    "insurerName": "DEF Insurance",
+    "productName": "Complete Motor Protection",
+    "productType": "motor",
+    "premiumAnnual": 800,
+    "premiumMonthly": 67,
+    "currency": "NPR",
+    "sumAssured": 500000,
+    "deductible": 2000,
+    "coveredItems": [
+      {"item": "comprehensive_damage", "limit": 500000},
+      {"item": "third_party_liability", "limit": 200000},
+      {"item": "personal_accident", "limit": 100000}
+    ],
+    "exclusions": [
+      "Driving under influence of alcohol",
+      "Racing or speed contests",
+      "Commercial use without endorsement"
+    ],
+    "waitingPeriods": [
+      {"condition": "theft", "periodDays": 30}
+    ],
+    "eligibilityRules": "age 18-65, valid driving license",
+    "riders": [
+      {"name": "zero_depreciation", "price": 150},
+      {"name": "engine_protection", "price": 100}
+    ],
+    "tcChunks": [
+      {
+        "chunkId": "c6",
+        "text": "Comprehensive coverage includes damage due to accidents, natural calamities, and theft. Third party liability is mandatory as per law.",
+        "page": 1,
+        "offset": 50
+      },
+      {
+        "chunkId": "c7",
+        "text": "Claims must be reported within 24 hours of the incident. Late reporting may result in claim rejection.",
+        "page": 3,
+        "offset": 90
+      }
+    ],
+    "lastUpdated": "2025-01-01T00:00:00.000Z",
+    "sourceDocumentHash": "sample-def-motor.pdf",
+    "isActive": true,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  }
+]

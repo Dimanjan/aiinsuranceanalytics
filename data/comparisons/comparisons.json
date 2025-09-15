@@ -1,0 +1,61 @@
+[
+  {
+    "userId": "6985061d-ff6f-4e0c-8391-2169228e29c5",
+    "productIds": [
+      "f7c1e5f4-003a-4399-93cb-eec94afd5d59"
+    ],
+    "userProfile": {
+      "age": 50,
+      "gender": "male",
+      "location": "ktm nepal",
+      "healthConditions": [
+        "diabetes, bp high"
+      ],
+      "budget": 30000,
+      "intendedUse": "self",
+      "riskTolerance": "medium",
+      "dependents": 3,
+      "income": 500000,
+      "preferences": {
+        "lowPremium": true,
+        "comprehensive": true,
+        "networkHospitals": true,
+        "cashless": true
+      },
+      "currency": "NPR",
+      "id": "6985061d-ff6f-4e0c-8391-2169228e29c5",
+      "createdAt": "2025-09-14T16:53:02.107Z",
+      "updatedAt": "2025-09-14T16:53:02.107Z"
+    },
+    "recommendations": [
+      {
+        "productId": "f7c1e5f4-003a-4399-93cb-eec94afd5d59",
+        "rank": 1,
+        "score": 75,
+        "explanation": "Premium of 800 NPR fits well within your budget of 30000 NPR.",
+        "pros": [
+          "Excellent value for money"
+        ],
+        "cons": [
+          "Limited coverage options"
+        ],
+        "risks": [],
+        "tcCitations": [],
+        "confidenceScore": 80
+      }
+    ],
+    "confidenceScore": 80,
+    "explanation": "Referenced T&C Snippets: ",
+    "tcCitations": [
+      {
+        "chunkId": "c6",
+        "text": "Comprehensive coverage includes damage due to accidents, natural calamities, and theft. Third party liability is mandatory as per law.",
+        "page": 1,
+        "source": "DEF Insurance - Complete Motor Protection"
+      }
+    ],
+    "id": "853d4345-f4cb-4ab8-98d8-d060cfc9cb92",
+    "createdAt": "2025-09-14T16:54:19.614Z",
+    "updatedAt": "2025-09-14T16:54:19.614Z"
+  }
+]

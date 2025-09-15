@@ -1,0 +1,25 @@
+[
+  {
+    "age": 50,
+    "gender": "male",
+    "location": "ktm nepal",
+    "healthConditions": [
+      "diabetes, bp high"
+    ],
+    "budget": 30000,
+    "intendedUse": "self",
+    "riskTolerance": "medium",
+    "dependents": 3,
+    "income": 500000,
+    "preferences": {
+      "lowPremium": true,
+      "comprehensive": true,
+      "networkHospitals": true,
+      "cashless": true
+    },
+    "currency": "NPR",
+    "id": "6985061d-ff6f-4e0c-8391-2169228e29c5",
+    "createdAt": "2025-09-14T16:53:02.107Z",
+    "updatedAt": "2025-09-14T16:53:02.107Z"
+  }
+]
